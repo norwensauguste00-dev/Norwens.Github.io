@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Norwens | Link in Bio</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --yellow: #FFD700;
+  --blue: #1E90FF;
+  --black: #0f0f0f;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f0f0f, #111827);
+  color: var(--white);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* HEADER */
+.profile {
+  margin-bottom: 30px;
+}
+
+.profile img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid var(--yellow);
+  box-shadow: 0 0 25px rgba(255, 215, 0, 0.4);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.profile img:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 35px rgba(30, 144, 255, 0.7);
+}
+
+.profile h1 {
+  margin-top: 15px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.profile p {
+  font-size: 14px;
+  opacity: 0.85;
+  margin-top: 5px;
+}
+
+/* BUTTONS */
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.link-btn {
+  background: linear-gradient(135deg, var(--yellow), var(--blue));
+  color: var(--black);
+  padding: 15px 18px;
+  border-radius: 14px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 500;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: slideUp 0.8s ease forwards;
+}
+
+.link-btn span {
+  font-size: 22px;
+}
+
+.link-btn small {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.link-btn:hover {
+  transform: scale(1.04);
+  box-shadow: 0 0 20px rgba(30, 144, 255, 0.6);
+}
+
+/* FOOTER */
+footer {
+  margin-top: 35px;
+  font-size: 12px;
+  opacity: 0.6;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 400px) {
+  .profile h1 {
+    font-size: 22px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- HEADER -->
+  <div class="profile">
+    <!-- Remplace le lien de l'image si besoin -->
+    <img src="https://i.imgur.com/8Km9tLL.png" alt="Photo de profil">
+    <h1>Norwens</h1>
+    <p>Créatif digital • Tech • Branding</p>
+  </div>
+
+  <!-- LINKS -->
+  <div class="links">
+    <a class="link-btn" href="https://www.instagram.com/norwens_" target="_blank">
+      <span>📸 Instagram</span>
+      <small>Créativité & lifestyle</small>
+    </a>
+
+    <a class="link-btn" href="https://www.facebook.com/share/1BsdUaodYy/" target="_blank">
+      <span>📘 Facebook</span>
+      <small>Communauté & projets</small>
+    </a>
+
+    <a class="link-btn" href="https://www.tiktok.com/@wennyloyal" target="_blank">
+      <span>🎵 TikTok</span>
+      <small>Contenus courts & impact</small>
+    </a>
+
+    <a class="link-btn" href="https://cash.app/$RealNorwens" target="_blank">
+      <span>💳 Cash App</span>
+      <small>Soutenir mon travail</small>
+    </a>
+
+    <a class="link-btn" href="https://wa.me/" target="_blank">
+      <span>💬 WhatsApp</span>
+      <small>Discutons de ton projet</small>
+    </a>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 Norwens • Tous droits réservés
+  </footer>
+
+</div>
+
+</body>
+</html>
